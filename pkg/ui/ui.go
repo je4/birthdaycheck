@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"birthdaycheck/pkg/birthday"
+	"github.com/je4/birthdaycheck/pkg/birthday"
 
 	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/container"
@@ -79,7 +79,10 @@ func BuildWindow(app fyne.App, cfg Config) fyne.Window {
 		ticker := time.NewTicker(1 * time.Second)
 		defer ticker.Stop()
 		for t := range ticker.C {
-			timeLabel.SetText(birthday.FormatGermanDateTime(t))
+			text := birthday.FormatGermanDateTime(t)
+			fyne.Do(func() {
+				timeLabel.SetText(text)
+			})
 		}
 	}()
 

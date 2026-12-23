@@ -4,7 +4,7 @@ import (
 	"flag"
 	"time"
 
-	"birthdaycheck/pkg/ui"
+	"github.com/je4/birthdaycheck/pkg/ui"
 
 	"fyne.io/fyne/v2/app"
 	"fyne.io/fyne/v2/theme"
