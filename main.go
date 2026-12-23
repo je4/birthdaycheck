@@ -19,7 +19,7 @@ func main() {
 	a.Settings().SetTheme(theme.LightTheme())
 
 	cfg := ui.Config{
-		AppTitle: "BirthCheck 3.6",
+		AppTitle: "BirthCheck",
 		CSVPath:  *csvPath,
 		MaxDays:  *maxDays,
 		Now:      time.Now(),

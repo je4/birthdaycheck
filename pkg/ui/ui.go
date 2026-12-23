@@ -25,7 +25,7 @@ type Config struct {
 // DefaultConfig returns default settings.
 func DefaultConfig() Config {
 	return Config{
-		AppTitle: "BirthCheck 3.6",
+		AppTitle: "BirthCheck",
 		CSVPath:  "data/geburtstag.csv",
 		MaxDays:  14,
 		Now:      time.Now(),
